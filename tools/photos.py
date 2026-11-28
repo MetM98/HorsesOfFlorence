@@ -60,6 +60,7 @@ def main():
             W, H = im.size
             im = im.crop((round(x0 * W), round(y0 * H), round(x1 * W), round(y1 * H)))
         for w, target in zip(widths, targets):
+            w = min(w, im.width)  # mai ingrandire oltre l'originale (es. foto da telefono)
             h = round(im.height * w / im.width)
             im.resize((w, h), Image.LANCZOS).save(target, "WEBP", quality=80 if w < 2400 else 76, method=6)
         item["width_1600"] = 1600
