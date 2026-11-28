@@ -164,10 +164,10 @@ Se esiste un file vettoriale originale del logo (AI, EPS, SVG o PDF vettoriale),
 
 ### Foto
 
-Le foto vengono da Unsplash (licenza gratuita, anche per uso commerciale). Quelle dei paesaggi sono le stesse del sito del B&B. Per sostituirle con foto vostre, ad esempio dei vostri cavalli e delle sessioni:
+Le foto vengono da Unsplash (licenza gratuita, anche per uso commerciale). Quelle dei paesaggi sono le stesse del sito del B&B. Fa eccezione `mare-hills` (la cavalla sauro davanti alle colline, nella sezione «I cavalli vivono immersi nella natura»), che è una foto vostra: l'originale è in `tools/originals/`. Per sostituire altre foto con le vostre, ad esempio dei vostri cavalli e delle sessioni:
 
-1. salvate il JPG in `tools/originals/<slug>.jpg`, usando lo slug della foto da sostituire (es. `mane`, `gaze`, `herd`);
-2. lanciate `python3 tools/photos.py --force` e poi `python3 build.py`.
+1. salvate il JPG in `tools/originals/<slug>.jpg`, usando lo slug della foto da sostituire (es. `mane`, `gaze`, `bay`);
+2. lanciate `python3 tools/photos.py --force` e poi `python3 build.py` (le foto più piccole di 1600 px non vengono ingrandite).
 
 ## Avvio in locale
 
@@ -228,7 +228,7 @@ Tutti i percorsi sono relativi, quindi il sito funziona anche con un dominio pro
 - [ ] Rileggere le traduzioni inglese e tedesca
 - [x] Email e cellulare (SMS e WhatsApp)
 - [ ] Dati del titolare in `src/site.json` per l'informativa privacy
-- [ ] Foto vere dei cavalli, delle sessioni e della struttura al posto di quelle di Unsplash
+- [ ] Foto vere dei cavalli, delle sessioni e della struttura al posto di quelle di Unsplash (la prima, `mare-hills`, è già online)
 - [ ] Link alla linea di abbigliamento ("Vesti la nostra filosofia") in `apparel_url`
 - [ ] Logo vettoriale originale, se disponibile
 - [ ] Pubblicazione definitiva: `under_construction` e `noindex` → `false`
